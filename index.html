@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Web-Pad Bridge</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="status">Connecting...</div>
+
+  <div id="rotate-overlay">
+    <div>Rotate your phone to landscape</div>
+  </div>
+
+  <!-- Player 1 (red) -->
+  <section id="player1" class="player player1 hidden">
+    <div class="control-zone left" data-button="LEFT">
+      <span>LEFT</span>
+    </div>
+    <div class="control-zone right" data-button="RIGHT">
+      <span>RIGHT</span>
+    </div>
+  </section>
+
+  <!-- Player 2 (blue) -->
+  <section id="player2" class="player player2 hidden">
+    <div class="control-zone left" data-button="LEFT">
+      <span>LEFT</span>
+    </div>
+    <div class="control-zone right" data-button="RIGHT">
+      <span>RIGHT</span>
+    </div>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
